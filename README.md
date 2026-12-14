@@ -1,16 +1,53 @@
-# React + Vite
+# The Royal Courtyard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive website for a fictional premium wedding venue, built as a
+concept portfolio project.
 
-Currently, two official plugins are available:
+**Live demo:** https://royal-courtyard-delta.vercel.app/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+> Note: This is a concept project. The venue, prices, reviews and contact
+> details are sample content, not a real business.
 
-## React Compiler
+![Hero](screenshots/hero.png)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## The Problem
 
-## Expanding the ESLint configuration
+Wedding venues rely on enquiries, but many have outdated websites or none
+at all. Visitors can't quickly see packages, photos or how to book.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## The Solution
+
+A fast, mobile-first website that guides a visitor from "what is this
+venue?" to "send an enquiry" in a few scrolls.
+
+## Features
+
+- Responsive layout for mobile and desktop
+- Hero, About, Amenities, Gallery, Packages, Testimonials and Contact sections
+- Working enquiry form (Formspree) with spam protection and success/error states
+- One-tap WhatsApp enquiry button with a pre-filled message
+- Embedded Google Map
+- SEO meta tags and social share preview
+
+## Tech Stack
+
+React, Vite, Tailwind CSS, Formspree, Vercel
+
+## Run Locally
+
+    npm install
+    npm run dev
+
+## Screenshots
+
+| Packages | Contact | Mobile |
+|---|---|---|
+| ![](screenshots/packages.png) | ![](screenshots/contact.png) | ![](screenshots/mobile.png) |
+
+## Image Credits
+
+Photos from [Unsplash/Pexels]: [Photographer 1], [Photographer 2], ...
+
+## Author
+
+Rohit Lodhi, [email / LinkedIn]
