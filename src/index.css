@@ -7,3 +7,8 @@
   --font-serif: "Playfair Display", serif;
   --font-sans: "Inter", sans-serif;
 }
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+}

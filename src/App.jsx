@@ -2,6 +2,8 @@ import Navbar from './components/Navbar'
 import Hero from './components/Hero'
 import About from './components/About'
 import Gallery from './components/Gallery'
+import Amenities from './components/Amenities'
+import Packages from './components/Packages'
 
 export default function App() {
   return (
@@ -10,7 +12,9 @@ export default function App() {
       <main>
         <Hero />
         <About />
+        <Amenities />
         <Gallery />
+        <Packages />
       </main>
     </>
   )
