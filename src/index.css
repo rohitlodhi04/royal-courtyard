@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+@theme {
+  --color-maroon: #6b1d2a;
+  --color-gold: #c9a24b;
+  --color-ivory: #faf6ee;
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Inter", sans-serif;
+}
