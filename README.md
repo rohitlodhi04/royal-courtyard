@@ -8,7 +8,7 @@ concept portfolio project.
 > Note: This is a concept project. The venue, prices, reviews and contact
 > details are sample content, not a real business.
 
-![Hero](screenshots/hero.png)
+
 
 ## The Problem
 
@@ -38,16 +38,6 @@ React, Vite, Tailwind CSS, Formspree, Vercel
     npm install
     npm run dev
 
-## Screenshots
-
-| Packages | Contact | Mobile |
-|---|---|---|
-| ![](screenshots/packages.png) | ![](screenshots/contact.png) | ![](screenshots/mobile.png) |
-
-## Image Credits
-
-Photos from [Unsplash/Pexels]: [Photographer 1], [Photographer 2], ...
-
 ## Author
 
-Rohit Lodhi, [email / LinkedIn]
+Rohit Rajput, [rohitworks.dev@gmail.com / https://www.linkedin.com/in/rohit-rajput-1972a6443/]
